@@ -6,5 +6,4 @@
 - [Getting started](Getting-Started)
 - [Construction and utilities](Construction-and-Utilities)
 - [Quest Projector](Quest-Projector)
-- [TNK3 encounter](TNK3-Encounter)
 - [Troubleshooting](Troubleshooting)
